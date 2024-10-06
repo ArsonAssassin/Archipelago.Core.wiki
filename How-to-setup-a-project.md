@@ -19,7 +19,7 @@ If you want to make use of the Archipelago.Core.GUI package, which includes a pr
 ## Step 3
 Adding the NuGet packages for the Memory Address Libraries.
 Right click on your project in the Solution Explorer (by default, this will be a panel on the right of the screen) and select Manage NuGet Packages
-![image](https://github.com/user-attachments/assets/ab4bdcf2-e402-4dff-9a56-a30e6058d1e2)
+![image](https://github.com/user-attachments/assets/ab4bdcf2-e402-4dff-9a56-a30e6058d1e2)  
 in the new page that opens, navigate to the Browse tab, and search for ArsonAssassin, or Archipelago. this should find the libraries.
 Select Archipelago.Core and install it to your project. If you are using the prebuilt GUI, you will also need to install Archipelago.Core.GUI separately.
 You can also select an emulator package if relevant, such as Archipelago.ePSXe. This is not mandatory, as you can instead implement your own GameClient (explained later)
