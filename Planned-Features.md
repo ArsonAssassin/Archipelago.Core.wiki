@@ -3,6 +3,8 @@
 * Stabilise Digimon world features  
 * Use List<string> for Category, instead of string
 * Pass ItemFlags through from Multiclient
+* Deathlink Support
+* Trap Support
 * More investigation into executing commands in Dark Souls Remastered
 * Better documentation for all of my code, libraries, games, etc
 * Create "External Tool" dll for BizHawk
