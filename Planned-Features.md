@@ -1,6 +1,8 @@
 * Stabilise current features in Spyro 3  
 * Bug fixing in Digimon World  
 * Stabilise Digimon world features  
+* Use List<string> for Category, instead of string
+* Pass ItemFlags through from Multiclient
 * More investigation into executing commands in Dark Souls Remastered
 * Better documentation for all of my code, libraries, games, etc
 * Create "External Tool" dll for BizHawk
