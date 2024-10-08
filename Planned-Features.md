@@ -6,7 +6,6 @@
 * More investigation into executing commands in Dark Souls Remastered
 * Better documentation for all of my code, libraries, games, etc
 * Create "External Tool" dll for BizHawk
-* Ability to "freeze" a memory address
 * Add Archipelago.BizHawk library
 * Finish adding all Floors and Miracle chests to Dark Cloud 2
 * Handle cutscene items in Dark Cloud 2
