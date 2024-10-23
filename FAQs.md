@@ -10,3 +10,5 @@ Maybe, let me know on discord, and i'll see whether it makes sense to add to the
 [Click here to see a list of currently planned work](https://github.com/ArsonAssassin/Archipelago.Core/wiki/Planned-Features)
 ## Linux support?
 Unfortunately, this library makes use of windows native libraries to get hold of a running process and use its memory, so this is a windows only library.
+## How do I set up and play <game>?
+[Click here for a guide]()
