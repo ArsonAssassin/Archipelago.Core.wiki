@@ -11,4 +11,4 @@ Maybe, let me know on discord, and i'll see whether it makes sense to add to the
 ## Linux support?
 Unfortunately, this library makes use of windows native libraries to get hold of a running process and use its memory, so this is a windows only library.
 ## How do I set up and play <game>?
-[Click here for a guide]()
+[Click here for a guide](https://github.com/ArsonAssassin/Archipelago.Core/wiki/How-to-start-playing-a-game-using-this-library)
