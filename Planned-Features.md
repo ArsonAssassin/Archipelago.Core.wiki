@@ -5,7 +5,6 @@
 * Pass ItemFlags through from Multiclient
 * Deathlink Support
 * Trap Support
-* More investigation into executing commands in Dark Souls Remastered
 * Better documentation for all of my code, libraries, games, etc
 * Create "External Tool" dll for BizHawk
 * Add Archipelago.BizHawk library
@@ -18,9 +17,7 @@
 * Add Moneybags unlocks to Spyro 3
 * Add Sparx skill unlocks to Spyro 3
 * Add Progression unlocks to digimon world (repaired bridge, unblocked mt panorama etc)
-* Finish implementing bosses and bonfires in Dark Souls Remastered
-* Add items to receive to Dark Souls Remastered
-* Set up Dark Souls Remastered APWorld
+* Finish implementing bonfires in Dark Souls Remastered
 * Create tracker for Spyro 3
 * Create tracker for Dark Cloud 2
 * Create tracker for Dark Souls Remastered
