@@ -4,8 +4,6 @@
 * Use List<string> for Category, instead of string
 * Pass ItemFlags through from Multiclient
 * Deathlink Support
-* Trap Support
-* Better documentation for all of my code, libraries, games, etc
 * Create "External Tool" dll for BizHawk
 * Add Archipelago.BizHawk library
 * Finish adding all Floors and Miracle chests to Dark Cloud 2
@@ -25,7 +23,6 @@
 * Capture memory addresses for Pokemon Snap
 * Finish APWorld and client for Pokemon Snap
 * Create tracker for pokemon snap
-* Refine Generic GUI in memory library
 * Spend more time working on ROM Patching for digimon world
 * Better logic for Dark Cloud 2
 * QOL options for implemented games
