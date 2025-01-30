@@ -3,7 +3,6 @@
 * Stabilise Digimon world features  
 * Use List<string> for Category, instead of string
 * Pass ItemFlags through from Multiclient
-* Deathlink Support
 * Create "External Tool" dll for BizHawk
 * Add Archipelago.BizHawk library
 * Finish adding all Floors and Miracle chests to Dark Cloud 2
@@ -19,7 +18,6 @@
 * Create tracker for Spyro 3
 * Create tracker for Dark Cloud 2
 * Create tracker for Dark Souls Remastered
-* Investigate other emulators for inclusion to library (retroarch, duckstation etc)
 * Capture memory addresses for Pokemon Snap
 * Finish APWorld and client for Pokemon Snap
 * Create tracker for pokemon snap
