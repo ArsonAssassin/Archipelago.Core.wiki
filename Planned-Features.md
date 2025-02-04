@@ -1,4 +1,5 @@
 * Stabilise current features in Spyro 3  
+* "Unstuck" button in client  
 * Bug fixing in Digimon World  
 * Stabilise Digimon world features  
 * Use List<string> for Category, instead of string
