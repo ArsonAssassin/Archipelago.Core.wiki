@@ -1,11 +1,8 @@
-* Stabilise current features in Spyro 3  
 * "Unstuck" button in client  
-* Bug fixing in Digimon World  
 * Stabilise Digimon world features  
 * Use List<string> for Category, instead of string
 * Pass ItemFlags through from Multiclient
 * Create "External Tool" dll for BizHawk
-* Add Archipelago.BizHawk library
 * Finish adding all Floors and Miracle chests to Dark Cloud 2
 * Handle cutscene items in Dark Cloud 2
 * Refactor Dark Cloud 2 code
@@ -18,13 +15,11 @@
 * Finish implementing bonfires in Dark Souls Remastered
 * Create tracker for Spyro 3
 * Create tracker for Dark Cloud 2
-* Create tracker for Dark Souls Remastered
 * Capture memory addresses for Pokemon Snap
 * Finish APWorld and client for Pokemon Snap
 * Create tracker for pokemon snap
 * Spend more time working on ROM Patching for digimon world
 * Better logic for Dark Cloud 2
-* QOL options for implemented games
 * Investigate idea for FTBQuests integration mod for Minecraft
 * Revisit Ys VIII code, decide on AP approach
 * Powerwash Simulator AP
